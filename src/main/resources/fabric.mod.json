@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "totemnull",
+  "version": "${version}",
+  "name": "Totem of the Null",
+  "description": "Invoque une armée de gardes full netherite et donne-leur des ordres.",
+  "authors": ["Toi"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.totemnull.TotemNullMod"],
+    "client": ["com.example.totemnull.TotemNullClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
